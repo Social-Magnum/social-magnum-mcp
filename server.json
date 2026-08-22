@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.socialmagnum/mcp",
+  "title": "Social Magnum",
+  "description": "Schedule posts to 8 social networks, reply to comments and read analytics from any MCP client.",
+  "version": "1.0.0",
+  "websiteUrl": "https://socialmagnum.com/mcp",
+  "repository": {
+    "url": "https://github.com/wasifmalikxx-debug/social-magnum-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://socialmagnum.com/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://socialmagnum.com/api/mcp"
+    }
+  ]
+}
