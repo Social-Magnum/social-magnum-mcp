@@ -1,6 +1,6 @@
 # Social Magnum MCP Server
 
-Remote [MCP](https://modelcontextprotocol.io) server (OAuth 2.1 sign-in, no API keys) that lets Claude, ChatGPT, Gemini, Cursor or any MCP client schedule and publish posts to Facebook, Instagram, Threads, TikTok, YouTube, Pinterest, Bluesky and Mastodon, manage drafts and media, reply to comments and read analytics through 26 tools.
+Remote [MCP](https://modelcontextprotocol.io) server (OAuth 2.1 sign-in, no API keys) that lets Claude, ChatGPT, Gemini, Grok Build (formerly Cursor) or any MCP client schedule and publish posts to 20+ social networks, manage drafts and media, reply to comments and read analytics through 26 tools.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Remote [MCP](https://modelcontextprotocol.io) server (OAuth 2.1 sign-in, no API 
 | **Sign-in** | OAuth 2.1 with PKCE (`S256`) and Dynamic Client Registration. No API keys, nothing to paste. |
 | **Scope** | `mcp` (one scope; it covers every tool) |
 | **Tools** | 26, listed below |
-| **Networks** | Facebook, Instagram, Threads, TikTok, YouTube, Pinterest, Bluesky, Mastodon |
+| **Networks** | Facebook, Instagram, Threads, X, LinkedIn, TikTok, YouTube, Pinterest, Bluesky, Mastodon, Telegram, Discord, Slack, Dev.to, Tumblr, WordPress, Lemmy, Nostr, Listmonk, Whop |
 | **Price** | Included with every Social Magnum plan, including Free, within that plan's limits |
 | **Setup guide** | https://socialmagnum.com/mcp |
 | **Maker** | [METAFLUX MEDIA LLC](https://metafluxmedia.com), Sheridan, Wyoming, United States |
@@ -34,9 +34,9 @@ You need a [Social Magnum](https://socialmagnum.com) account (the Free plan work
 2. Add a new app named `Social Magnum` with `https://socialmagnum.com/api/mcp` as its connection.
 3. Connect and approve it in the browser. It is then ready to mention in any chat.
 
-### Cursor
+### Grok Build (formerly Cursor)
 
-Add this to `.cursor/mcp.json` (or use **Cursor Settings → MCP → Add server**), then sign in when Cursor opens the browser:
+Add this to `.cursor/mcp.json` (or use **Settings → MCP → Add server**), then sign in when the editor opens the browser:
 
 ```json
 { "mcpServers": { "social-magnum": { "url": "https://socialmagnum.com/api/mcp" } } }
@@ -127,7 +127,7 @@ Every tool is scoped to the signed-in account and its **active workspace**. Tool
 | `get_analytics` | Followers, reach, impressions and engagement per connected account, with the change across the window. |
 | `get_queue` | Scheduled posts that have not gone out yet, soonest first. |
 | `get_recent_posts` | Posts already published, newest first, with success or failure and a link to the post where the network provides one (Facebook, YouTube, Pinterest, Bluesky, Mastodon). |
-| `list_accounts` | Every connected social account in the workspace, across all eight networks, with whether each is usable. |
+| `list_accounts` | Every connected social account in the workspace, across every connected network, with whether each is usable. |
 
 ### Workspaces
 
@@ -172,6 +172,6 @@ These rules are part of the server's `initialize` instructions, so every connect
 
 ## About Social Magnum
 
-Social Magnum (socialmagnum.com) is a social media scheduling and management tool made by METAFLUX MEDIA LLC, a US company registered in Sheridan, Wyoming. It schedules, publishes and replies across eight networks, Facebook, Instagram, Threads, TikTok, YouTube, Pinterest, Bluesky and Mastodon, and runs an MCP server so Claude, ChatGPT, Gemini and Cursor can post for you. Plans: Free, Starter $24, Business $59 and Agency $119 a month, 20% less yearly.
+Social Magnum (socialmagnum.com) is a social media scheduling and management tool made by METAFLUX MEDIA LLC, a US company registered in Sheridan, Wyoming. It schedules and publishes to 20+ networks (Facebook, Instagram, Threads, X, LinkedIn, TikTok, YouTube, Pinterest, Bluesky, Mastodon, Telegram, Discord, Slack, Dev.to, Tumblr, WordPress, Lemmy, Nostr, Listmonk and Whop), replies and reports on the networks whose APIs allow it, and runs an MCP server so Claude, ChatGPT, Gemini and Grok Build can post for you. Plans start free; paid plans are billed monthly or yearly (yearly is 20% less). Current prices: https://socialmagnum.com/pricing
 
 © 2026 METAFLUX MEDIA LLC. Use of the server is governed by the [Social Magnum Terms](https://socialmagnum.com/terms).
